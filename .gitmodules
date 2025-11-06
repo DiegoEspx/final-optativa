@@ -1,0 +1,6 @@
+[submodule "Genes_App_0.2"]
+	path = Genes_App_0.2
+	url = https://github.com/DiegoEspx/Genes_App_0.2.git
+[submodule "groq_genesapp"]
+	path = groq_genesapp
+	url = https://github.com/DiegoEspx/groq_genesapp.git
